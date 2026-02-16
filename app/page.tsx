@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <div className="min-h-screen bg-gray-100 flex items-center justify-center p-8">
-      <div className="max-w-sm bg-white rounded-lg shadow-lg overflow-hidden">
+      <div className="max-w-sm bg-white rounded-lg shadow-lg overflow-hidden border-4 border-red-400">
         <img 
           src="https://static.vecteezy.com/system/resources/previews/001/882/528/non_2x/beautiful-landscape-pine-forest-with-mesmerizing-mountain-views-free-vector.jpg"
           alt="Mountain landscape"
